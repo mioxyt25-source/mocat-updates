@@ -5,6 +5,6 @@
   "shortDescription": "تحسينات في الأداء وإصلاح مشاكل سابقة + ميزات جديدة",
   "fullDescription": "التحديث 1.1 يتضمن:\n\n• تحسين سرعة فتح الشات\n• إصلاح مشكلة عدم ظهور الستيكرات\n• تحسين استقرار التطبيق\n• إصلاحات أمان\n• تحسين استجابة البحث عن المستخدمين\n\nنوصي بالتحديث للحصول على أفضل تجربة.",
   "downloadUrl": "https://github.com/mioxyt25-source/mocat-updates/releases/download/v1.1/mocat-1.1.apk",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "sha256": ""
 }
